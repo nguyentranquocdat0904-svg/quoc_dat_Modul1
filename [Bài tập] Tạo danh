@@ -1,5 +1,5 @@
-<ul style="list-style-type:">
-  <li>Việt Nam</li>
+<ul style="list-style-type: ">
+  <li><h2>Việt Nam</h2></li>
     <ul>
       <ol type="1">
       <li>Hà Nội</li>
@@ -7,7 +7,7 @@
       <li>Huế</li>
       <li>Đà Nẵng</li>
     </ul>
-    <li>Hoa Kỳ</li>
+    <li><h2>Hoa Kỳ</h2></li>
       <ul>
         <ol type="1">
         <li>New York</li>
@@ -15,7 +15,7 @@
         <li>Chicago</li>
         <li>Houston</li>
       </ul>
-        <li>Trung Quốc</li>
+        <li><h2>Trung Quốc</h2></li>
         <ul>
           <ol type="1">
             <li>Beijing</li>
