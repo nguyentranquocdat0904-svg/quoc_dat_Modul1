@@ -1,25 +1,29 @@
-<ul style="list-style-type: ">
-  <li><h2>Việt Nam</h2></li>
-    <ul>
-      <ol type="1">
-      <li>Hà Nội</li>
-      <li>Sài Gòn</li>
-      <li>Huế</li>
-      <li>Đà Nẵng</li>
-    </ul>
-    <li><h2>Hoa Kỳ</h2></li>
-      <ul>
-        <ol type="1">
-        <li>New York</li>
-        <li>Los Angeles</li>
-        <li>Chicago</li>
-        <li>Houston</li>
-      </ul>
-        <li><h2>Trung Quốc</h2></li>
-        <ul>
-          <ol type="1">
-            <li>Beijing</li>
-            <li>Chongqing</li>
-            <li>Shanghai</li>
-            <li>Tianjin</li>
-        </ul>
+<ul style="list-style-type: disc;"> 
+  <li>Việt Nam</li> 
+  <ul> 
+    <ol type="1"> 
+      <li>Hà Nội</li> 
+      <li>Sài Gòn</li> 
+      <li>Huế</li> 
+      <li>Đà Nẵng</li> 
+    </ol>
+  </ul> 
+  <li>Hoa Kỳ</li> 
+  <ul> 
+    <ol type="1"> 
+      <li>New York</li> 
+      <li>Los Angeles</li> 
+      <li>Chicago</li> 
+      <li>Houston</li> 
+    </ol>
+  </ul> 
+  <li>Trung Quốc</li> 
+  <ul> 
+    <ol type="1"> 
+      <li>Beijing</li> 
+      <li>Chongqing</li> 
+      <li>Shanghai</li> 
+      <li>Tianjin</li> 
+    </ol>
+  </ul>
+</ul>
